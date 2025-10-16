@@ -16,9 +16,12 @@ const app = Vue.createApp({
         addToCart() {
             this.cart += 1
         },
+        //Challenge method to remove item from cart
         removeOutCart() {
             this.cart -= 1
-        },
+        }
+        //Challenge method to remove item from cart
+        ,
         updateImage(variantImage) {
             this.image = variantImage
         }
