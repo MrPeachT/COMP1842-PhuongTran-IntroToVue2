@@ -28,6 +28,7 @@
             </ul>
             <div v-for="variant in variants" :key="variant.id" @mouseover="updateImage(variant.image)">{{ variant.color }}</div>
             <button class="button" v-on:click="addToCart">Add to Cart</button>
+            <!-- Lesson 6: Challange: Create a second button that removes an item from the cart. It should not allow the cart to go below zero. -->
             <button class="button" v-on:click="removeOutCart">Remove From Cart</button>
           </div>
         </div>
